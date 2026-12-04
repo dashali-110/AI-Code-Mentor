@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Code Mentor</title>
+
+<link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+AI Code Mentor
+</div>
+
+<div class="menu">
+
+<button onclick="showPage('home')">
+خانه
+</button>
+
+<button onclick="showPage('register')">
+ثبت نام
+</button>
+
+<button onclick="showPage('login')">
+ورود
+</button>
+
+<button onclick="showPage('dashboard')">
+داشبورد
+</button>
+
+</div>
+
+</nav>
+
+<!-- =====================
+HOME
+===================== -->
+
+<section id="home" class="page active">
+
+<div class="hero">
+
+<h1>
+AI Code Mentor
+</h1>
+
+<p>
+دستیار هوشمند یادگیری برنامه نویسی برای دانشجویان و توسعه دهندگان.
+کدهای خود را تحلیل کنید، خطاها را تشخیص دهید،
+تمرین دریافت کنید و پیشرفت خود را دنبال نمایید.
+</p>
+
+<button
+class="start-btn"
+onclick="showPage('register')">
+
+شروع استفاده
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =====================
+FEATURES
+===================== -->
+
+<section class="features">
+
+<h2>
+قابلیت های سامانه
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<h3>
+تحلیل کد
+</h3>
+
+<p>
+بررسی ساختار برنامه و تشخیص خطاها.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h3>
+پیشنهاد اصلاح
+</h3>
+
+<p>
+نمایش راهکار برای رفع خطا.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h3>
+تمرین تعاملی
+</h3>
+
+<p>
+تمرین های متناسب با خطاهای شما.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<h3>
+پیگیری پیشرفت
+</h3>
+
+<p>
+نمایش سطح و امتیاز کاربر.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================
+WHY US
+===================== -->
+
+<section class="why-us">
+
+<h2>
+چرا AI Code Mentor؟
+</h2>
+
+<ul>
+
+<li>
+✓ تحلیل سریع خطاهای رایج
+</li>
+
+<li>
+✓ مناسب دانشجویان
+</li>
+
+<li>
+✓ آموزش مبتنی بر تمرین
+</li>
+
+<li>
+✓ سطح بندی مهارت
+</li>
+
+<li>
+✓ سیستم XP و Badge
+</li>
+
+</ul>
+
+</section>
+
+<!-- =====================
+STATS
+===================== -->
+
+<section class="stats">
+
+<div class="stat-box">
+
+<h2>
+500+
+</h2>
+
+<p>
+تحلیل کد
+</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>
+100+
+</h2>
+
+<p>
+تمرین
+</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>
+50+
+</h2>
+
+<p>
+کاربر فعال
+</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>
+7+
+</h2>
+
+<p>
+زبان برنامه نویسی
+</p>
+
+</div>
+
+</section>
+
+<!-- =====================
+REGISTER
+===================== -->
+
+<section id="register" class="page">
+
+<div class="form-box">
+
+<h2>
+ثبت نام
+</h2>
+
+<input
+id="regName"
+type="text"
+placeholder="نام و نام خانوادگی">
+
+<input
+id="regEmail"
+type="email"
+placeholder="ایمیل">
+
+<input
+id="regPass"
+type="password"
+placeholder="رمز عبور">
+
+<button onclick="registerUser()">
+
+ثبت نام
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =====================
+LOGIN
+===================== -->
+
+<section id="login" class="page">
+
+<div class="form-box">
+
+<h2>
+ورود
+</h2>
+
+<input
+id="loginEmail"
+type="email"
+placeholder="ایمیل">
+
+<input
+id="loginPass"
+type="password"
+placeholder="رمز عبور">
+
+<button onclick="loginUser()">
+
+ورود
+
+</button>
+
+</div>
+
+</section>
+
+<!-- =====================
+DASHBOARD
+===================== -->
+
+<section id="dashboard" class="page">
+
+<h2 id="welcome">
+
+خوش آمدی
+
+</h2>
+
+<br>
+
+<div class="dashboard-grid">
+
+<div class="card">
+
+<h3>
+
+تعداد تحلیل ها
+
+</h3>
+
+<p id="analysisCount">
+
+0
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+تمرین های تکمیل شده
+
+</h3>
+
+<p id="exerciseCount">
+
+0
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+سطح کاربر
+
+</h3>
+
+<p id="userLevel">
+
+Beginner
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+XP
+
+</h3>
+
+<p id="userXP">
+
+0
+
+</p>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="card">
+
+<h3>
+
+مدال ها
+
+</h3>
+
+<p id="badgeList">
+
+هنوز مدالی کسب نشده است.
+
+</p>
+
+</div>
+
+<br>
+
+<div class="card">
+
+<h3>
+
+تاریخچه تحلیل ها
+
+</h3>
+
+<div id="historyBox">
+
+هنوز تحلیلی انجام نشده است.
+
+</div>
+
+</div>
+
+<br>
+
+<button
+class="start-btn"
+onclick="showPage('analysis')">
+
+تحلیل کد
+
+</button>
+
+<button
+class="start-btn"
+onclick="showPage('progress-page')">
+
+پیشرفت
+
+</button>
+
+<button
+class="start-btn"
+onclick="logoutUser()">
+
+خروج
+
+</button>
+
+</section>
+
+<!-- =====================
+ANALYSIS
+===================== -->
+
+<section id="analysis" class="page">
+
+<h2>
+
+تحلیل کد
+
+</h2>
+
+<br>
+
+<select id="languageSelect">
+
+<option value="c">
+C
+</option>
+
+<option value="cpp">
+C++
+</option>
+
+<option value="python">
+Python
+</option>
+
+<option value="java">
+Java
+</option>
+
+<option value="javascript">
+JavaScript
+</option>
+
+<option value="html">
+HTML
+</option>
+
+<option value="css">
+CSS
+</option>
+
+</select>
+
+<textarea
+placeholder="کد خود را اینجا وارد کنید">
+</textarea>
+
+<button
+class="analyze-btn"
+onclick="analyzeCode()">
+
+تحلیل کد
+
+</button>
+
+</section>
+
+<!-- =====================
+RESULT
+===================== -->
+
+<section id="result" class="page">
+
+<h2>
+
+نتیجه تحلیل
+
+</h2>
+
+<div class="result-box">
+
+<h3>
+
+خطا
+
+</h3>
+
+<p>
+
+در انتظار تحلیل...
+
+</p>
+
+</div>
+
+<br>
+
+<div class="result-box">
+
+<h3>
+
+تمرین پیشنهادی
+
+</h3>
+
+<div id="exerciseBox">
+
+تمرین های پیشنهادی در اینجا نمایش داده می‌شوند.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================
+PROGRESS
+===================== -->
+
+<section id="progress-page" class="page">
+
+<h2>
+
+پیشرفت کاربر
+
+</h2>
+
+<br>
+
+<div class="progress-item">
+
+<p>
+HTML - 90%
+</p>
+
+<div class="progress-bar">
+
+<div
+class="progress"
+style="width:90%">
+</div>
+
+</div>
+
+</div>
+
+<div class="progress-item">
+
+<p>
+CSS - 80%
+</p>
+
+<div class="progress-bar">
+
+<div
+class="progress"
+style="width:80%">
+</div>
+
+</div>
+
+</div>
+
+<div class="progress-item">
+
+<p>
+JavaScript - 75%
+</p>
+
+<div class="progress-bar">
+
+<div
+class="progress"
+style="width:75%">
+</div>
+
+</div>
+
+</div>
+
+<div class="progress-item">
+
+<p>
+C++ - 60%
+</p>
+
+<div class="progress-bar">
+
+<div
+class="progress"
+style="width:60%">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+AI Code Mentor
+
+<br>
+
+Software Engineering Project
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

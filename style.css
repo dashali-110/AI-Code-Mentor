@@ -1,0 +1,368 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#081735;
+    color:#fff;
+    min-height:100vh;
+}
+
+/* =======================
+   Navbar
+======================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#091b42;
+    box-shadow:0 0 20px rgba(0,0,0,.25);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#42b3ff;
+    font-size:38px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:12px;
+}
+
+.menu button{
+    border:none;
+    background:#2f68ff;
+    color:white;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.menu button:hover{
+    transform:translateY(-3px);
+    background:#4285ff;
+}
+
+/* =======================
+   Pages
+======================= */
+
+.page{
+    display:none;
+    padding:30px;
+}
+
+.active{
+    display:block;
+}
+
+/* =======================
+   Hero
+======================= */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:56px;
+    margin-bottom:15px;
+    color:white;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+    line-height:2;
+    color:#d4d8e3;
+}
+
+.start-btn{
+    margin-top:30px;
+    border:none;
+    background:#42b3ff;
+    color:#081735;
+    padding:15px 35px;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.start-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* =======================
+   Forms
+======================= */
+
+.form-box{
+    max-width:500px;
+    margin:40px auto;
+    background:#0f244d;
+    padding:30px;
+    border-radius:20px;
+}
+
+.form-box h2{
+    margin-bottom:20px;
+    text-align:center;
+    color:#42b3ff;
+}
+
+.form-box input{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.form-box button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#42b3ff;
+    color:#081735;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* =======================
+   Dashboard
+======================= */
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.card{
+    background:#0f244d;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#42b3ff;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:20px;
+}
+
+/* =======================
+   Features
+======================= */
+
+.features{
+    padding:60px 20px;
+}
+
+.features h2{
+    text-align:center;
+    color:#42b3ff;
+    margin-bottom:40px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.feature-card{
+    background:#0f244d;
+    padding:25px;
+    border-radius:15px;
+}
+
+.feature-card h3{
+    color:#42b3ff;
+    margin-bottom:10px;
+}
+
+.feature-card p{
+    line-height:1.8;
+}
+
+/* =======================
+   Why Us
+======================= */
+
+.why-us{
+    padding:60px 20px;
+}
+
+.why-us h2{
+    text-align:center;
+    color:#42b3ff;
+    margin-bottom:25px;
+}
+
+.why-us ul{
+    max-width:700px;
+    margin:auto;
+    list-style:none;
+    line-height:2.5;
+    font-size:18px;
+}
+
+/* =======================
+   Statistics
+======================= */
+
+.stats{
+    padding:50px 20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.stat-box{
+    background:#0f244d;
+    text-align:center;
+    border-radius:15px;
+    padding:30px;
+}
+
+.stat-box h2{
+    font-size:40px;
+    color:#42b3ff;
+}
+
+.stat-box p{
+    margin-top:10px;
+}
+
+/* =======================
+   Analysis
+======================= */
+
+select,
+textarea{
+    width:100%;
+    border:none;
+    border-radius:12px;
+    padding:15px;
+    margin-top:15px;
+}
+
+textarea{
+    height:300px;
+    resize:none;
+}
+
+.analyze-btn{
+    width:100%;
+    margin-top:15px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#42b3ff;
+    color:#081735;
+    font-weight:bold;
+}
+
+/* =======================
+   Result
+======================= */
+
+.result-box{
+    background:#0f244d;
+    border-radius:15px;
+    padding:25px;
+    margin-top:20px;
+}
+
+.result-box h3{
+    color:#42b3ff;
+}
+
+/* =======================
+   Progress
+======================= */
+
+.progress-item{
+    margin-bottom:25px;
+}
+
+.progress-bar{
+    background:#132d61;
+    height:20px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress{
+    background:#42b3ff;
+    height:100%;
+}
+
+/* =======================
+   Footer
+======================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+    background:#091b42;
+    color:#bfc7d9;
+}
+
+/* =======================
+   Responsive
+======================= */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .page{
+        padding:20px;
+    }
+
+}
